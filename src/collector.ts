@@ -6,10 +6,10 @@ import * as anchor from "@coral-xyz/anchor";
 import { Program } from "@coral-xyz/anchor";
 import { PublicKey } from "@solana/web3.js";
 
-import * as users from "../../tx-on-chain/examples/devnet/common/users";
-import * as config from "../../tx-on-chain/examples/devnet/common/config";
-import { Txoracle } from "../../tx-on-chain/examples/devnet/types/txoracle";
-import TxoracleJson from "../../tx-on-chain/examples/devnet/idl/txoracle.json";
+import * as users from "./txline/common/users";
+import * as config from "./txline/common/config";
+import { Txoracle } from "./txline/types/txoracle";
+import TxoracleJson from "./txline/idl/txoracle.json";
 
 type StreamKind = "odds" | "scores";
 

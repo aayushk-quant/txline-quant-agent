@@ -3,8 +3,12 @@
     "target": "ES2022",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
-    "lib": ["ES2022"],
-    "types": ["node"],
+    "lib": [
+      "ES2022"
+    ],
+    "types": [
+      "node"
+    ],
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "resolveJsonModule": true,
@@ -15,7 +19,6 @@
   },
   "include": [
     "src/**/*.ts",
-    "../tx-on-chain/examples/devnet/**/*.ts",
-    "../tx-on-chain/examples/devnet/**/*.json"
+    "src/**/*.json"
   ]
 }

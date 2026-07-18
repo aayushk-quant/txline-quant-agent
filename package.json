@@ -15,10 +15,12 @@
   "type": "commonjs",
   "dependencies": {
     "@coral-xyz/anchor": "^0.32.1",
+    "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.98.4",
     "axios": "^1.18.1",
     "bn.js": "^5.2.5",
-    "eventsource": "^4.1.0"
+    "eventsource": "^4.1.0",
+    "tweetnacl": "^1.0.3"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
