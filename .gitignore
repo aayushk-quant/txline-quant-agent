@@ -3,3 +3,11 @@ data/
 .env
 *.log
 .DS_Store
+
+.venv/
+__pycache__/
+*.pyc
+
+# Generated model artefacts
+model/*.joblib
+model/xgboost_*.json
