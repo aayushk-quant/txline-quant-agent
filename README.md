@@ -1,8 +1,8 @@
 # TxLINE Quant Agent
 
-An AI-assisted research prototype that consumes live TxLINE football market data, engineers short-horizon features, generates XGBoost probability-movement signals, and evaluates them through confidence-filtered paper trading.
+A research prototype that consumes live TxLINE football market data, engineers short-horizon features, generates XGBoost probability-movement signals, and evaluates them through confidence-filtered paper trading.
 
-> This project was developed with extensive generative-AI assistance. It is an experimental hackathon and learning prototype, not production trading software or evidence of a profitable strategy.
+> This is an experimental hackathon and learning prototype. Results are based on limited data and synthetic paper trading; it is not production trading software or evidence of a profitable strategy.
 
 ## Overview
 
@@ -53,7 +53,7 @@ Streamlit dashboard
 
 The current meaningful experiment uses a chronological split from one actively moving fixture.
 
-### Model evaluation
+### Model Evaluation
 
 | Metric | Result |
 |---|---:|
@@ -65,7 +65,7 @@ The current meaningful experiment uses a chronological split from one actively m
 
 The model did not outperform the majority baseline on overall accuracy. It did, however, produce a smaller subset of higher-confidence signals for the paper-trading demonstration.
 
-### Confidence-filtered paper trading
+### Confidence-Filtered Paper Trading
 
 | Metric | Result |
 |---|---:|
@@ -189,9 +189,9 @@ python model/train_timesplit.py
 
 The chronological experiment uses:
 
-- the first 70% of observations for training
-- the final 30% for testing
-- a 45-second purge window around the split
+- The first 70% of observations for training
+- The final 30% for testing
+- A 45-second purge window around the split
 
 ## Paper Trading
 
@@ -201,11 +201,11 @@ python model/paper_trade.py
 
 The paper trader:
 
-- uses only high-confidence predictions
-- requires a confidence advantage over the opposite direction
-- prevents overlapping positions in the same market
-- applies a synthetic transaction cost
-- writes results to `data/paper_trades.csv`
+- Uses only high-confidence predictions
+- Requires a confidence advantage over the opposite direction
+- Prevents overlapping positions in the same market
+- Applies a synthetic transaction cost
+- Writes results to `data/paper_trades.csv`
 
 ## Dashboard
 
@@ -215,11 +215,11 @@ streamlit run dashboard/app.py
 
 The dashboard displays:
 
-- latest normalised markets
-- model predictions
-- confidence levels
-- executed paper trades
-- cumulative synthetic P&L
+- Latest normalised markets
+- Model predictions
+- Confidence levels
+- Executed paper trades
+- Cumulative synthetic P&L
 
 ## Limitations
 
